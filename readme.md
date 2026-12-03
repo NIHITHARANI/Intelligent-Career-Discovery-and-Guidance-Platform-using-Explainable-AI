@@ -1,4 +1,4 @@
 #CareerDNA 
 
 
-Our startup project 🚀
+Our Startup project 🚀
